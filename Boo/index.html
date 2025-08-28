@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="Style.css">
+    <title>Programa con bootstrap</title>
+</head>
+<body>
+    <nav class="mi-navbar navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"><img src="Image/Logo.jpg" alt="Imagen Logo"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+              </form>
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="https://www.google.com/maps">Mapa</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="https://i.ytimg.com/vi/Av5yXP3Lwto/sddefault.jpg">Incidentes</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Generar
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="https://lideco.com/lideco/images/newsletter/Abril2017/NSL6_Servicio_Alerta_Slider.jpg">Alertas</a></li>
+                  <li><a class="dropdown-item" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkvZ9--I1FCH3QhCBEi2yVUDt9worzTk8hFA&s">Reportes</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="https://verdecora.es/blog/wp-content/uploads/2022/07/vacaciones-hamster.jpg">Otros</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Ayuda</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    
+      <div id="carouselExample" class="carrousel-item carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Fire_inside_an_abandoned_convent_in_Massueville%2C_Quebec%2C_Canada.jpg" class="d-block w-100" alt="Imagen 1 carousel">
+          </div>
+          <div class="carousel-item">
+            <img src="https://media.elcomercio.com/wp-content/uploads/2024/11/velasco-ibarra-siniestro-1024x683.jpg" class="d-block w-100" alt="Imagen 2 carousel">
+          </div>
+          <div class="carousel-item">
+            <img src="https://www.eldivisadero.cl/media/Noticias/for_fot20783.jpg" class="d-block w-100" alt="Imagen 3 carousel">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <div class="container mt-5">
+        <h2 class="text-center">Bienvenido a Safe Rescue</h2>
+        <p class="text-center">La solución integral para la gestión de incidentes y catástrofes en tu comunidad.</p>
+      </div>
+
+        <div class="container-card mt-4">
+            <div class="row">  <!--Para que se ubique en la misma fila-->
+                <div class="col">
+                    <div class="card-cont" style="width: 18rem;">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfmM79GbXBzN8Jby066MQGyHr2i9cy8uG1XA&s" class="card-img-top" alt="Imagen 1 tarjeta">
+                        <div class="card-body">
+                        <h5 class="card-title">Bomberos de Chile</h5>
+                        <p class="card-text">Bomberos de Chile es una institución nacional voluntaria que atiende emergencias como incendios y accidentes, opera con el número 132, y se puede postular para ser bombero a partir de los 18 años.</p>
+                        <a href="https://www.bomberos.cl/" class="btn btn-primary">Vistar sitio</a>
+                        </div>
+                    </div>
+                </div>
+            
+
+                <div class="col">
+                    <div class="card-cont" style="width: 18rem;">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ5uDT9_KpHptGAg5dJ091LMbO31ghQ6KfWQ&s" class="card-img-top" alt="Imagen 1 tarjeta">
+                        <div class="card-body">
+                        <h5 class="card-title">SOSAFE</h5>
+                        <p class="card-text">SOSAFE es una aplicación móvil de seguridad vecinal y una red social ciudadana que permite a los usuarios reportar incidentes en su comunidad, como robos, actividades sospechosas o mascotas perdidas, conectando así a vecinos, servicios de seguridad, municipalidades y otras instituciones para mejorar la seguridad y generar colaboración en tiempo real. </p>
+                        <a href="https://es.sosafeapp.com/" class="btn btn-primary">Vistar sitio</a>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col">
+                    <div class="card-cont" style="width: 18rem;">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2THH9k10f1IxiSICAM0xY9FAnxt9ri-3nmw&s" class="card-img-top" alt="Imagen 1 tarjeta">
+                        <div class="card-body">
+                        <h5 class="card-title">CORFO</h5>
+                        <p class="card-text">CORFO (Corporación de Fomento de la Producción) es un servicio público descentralizado chileno que apoya el emprendimiento, la innovación y la competitividad para impulsar el desarrollo económico y social del país. Nació en 1939, tras el terremoto de Chillán, con el fin de industrializar y reconstruir la nación.</p>
+                        <a href="https://corfo.cl/sites/cpp/" class="btn btn-primary">Vistar sitio</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+       </div>
+
+       <div class="container text-center mt-5 mb-5">
+            <button type="button" class="btn btn-primary">Acceder</button>
+            <button type="button" class="btn btn-warning">Contacto</button>
+            <button type="button" class="btn btn-danger">Políticas</button>
+      </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
